@@ -1,0 +1,21 @@
+# Exclude build and IDE files
+.gradle/
+.idea/
+build/
+out/
+bin/
+
+# Exclude git history
+.git/
+.gitignore
+.gitattributes
+
+# Exclude documentation and local scripts
+HELP.md
+AGENTS.md
+gradlew.bat
+*.iml
+
+# Exclude Docker files themselves
+Dockerfile
+.dockerignore
